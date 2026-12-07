@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка аромата — Aroma Gallery</title>
+    <meta name="description" content="Подробное описание аромата в Aroma Gallery: пирамида нот, характеристики, бренд и рекомендации по выбору.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lora:wght@400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+<header class="shapka">
+    <div class="container">
+         <a href="../home/index.html" class="logo">AROMA GALLERY</a>
+        
+        <input type="checkbox" id="burger-toggle" class="burger-toggle">
+        <label for="burger-toggle" class="burger">☰</label>
+
+        <nav class="menu">
+            <a href="../index.html">Главная</a>
+            <a href="../new/new.html">Новинки</a>
+            <a href="../popular/popular.html">Популярные</a>
+            <a href="../selection/selectoin.html">Подбор</a>
+            <a href="../favorites/favorites.html">Избранное</a>
+            <a href="../FAQ/faq.html">FAQ</a>
+            <a href="../contacts/contacts.html">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<main class="product-page">
+    <div class="bg-overlay" id="bg-image"></div>
+    <div class="container product-container">
+        
+        <!-- стрелка назад -->
+        <a href="javascript:history.back()" class="back-btn">←</a>
+
+        <div class="product-content">
+            <!-- левая колонка -->
+            <div class="product-image-block">
+                <div class="product-img-wrapper">
+                    <img src="../photo/popular/Sauvage-Elixir.webp" alt="Аромат" id="product-img">
+                    <div class="heart-icon">♡</div>
+                </div>
+                
+                <!-- лайки -->
+                <div class="like-block">
+                    <div class="like-item" id="like-btn">
+                        <img src="../product/like.svg" alt="Лайк" class="like-icon" id="like-icon">
+                        <span id="like-count">0</span>
+                    </div>
+                    <div class="like-item" id="dislike-btn">
+                        <img src="../product/dislike.svg" alt="Дизлайк" class="like-icon" id="dislike-icon">
+                        <span id="dislike-count">0</span>
+                    </div>
+                </div>
+            </div> 
+
+            <!-- правая колонка -->
+            <div class="product-info-block">
+                <h1 class="product-brand" id="product-brand">БРЕНД</h1>
+                <h2 class="product-title" id="product-title">НАЗВАНИЕ</h2>
+                
+                <ul class="product-specs">
+                    <li><span>Год выпуска:</span> <span id="product-year">2024</span></li>
+                    <li><span>Пол:</span> <span id="product-gender">Унисекс</span></li>
+                    <li><span>Семейство:</span> <span id="product-family">Восточное</span></li>
+                </ul>
+
+                <div class="product-notes">
+                    <h3>Пирамида нот:</h3>
+                    <p><span>Верхние:</span> <span id="notes-top">...</span></p>
+                    <p><span>Средние:</span> <span id="notes-middle">...</span></p>
+                    <p><span>Базовые:</span> <span id="notes-base">...</span></p>
+                </div>
+
+                <div class="product-description">
+                    <h3>Об аромате:</h3>
+                    <p id="product-desc">...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="podval">
+    <p>КИПФИН Финансового университета при Правительстве РФ</p>
+    <p>Борисова Юлия 3ИСИП-724</p>
+    <p> &copy; 2026 Aroma Gallery</p>
+</footer>
+<script src="../db/db.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

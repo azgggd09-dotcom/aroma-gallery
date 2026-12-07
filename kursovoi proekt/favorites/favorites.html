@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Избранное — Aroma Gallery</title>
+    <meta name="description" content="Ваша личная коллекция избранных ароматов в Aroma Gallery. Сохраняйте любимые композиции для быстрого доступа.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lora:wght@400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="favorites.css">
+</head>
+<body>
+
+<header class="shapka">
+    <div class="container">
+         <a href="../home/index.html" class="logo">AROMA GALLERY</a>
+        
+        <input type="checkbox" id="burger-toggle" class="burger-toggle">
+        <label for="burger-toggle" class="burger">☰</label>
+
+        <nav class="menu">
+            <a href="../index.html">Главная</a>
+            <a href="../new/new.html">Новинки</a>
+            <a href="../popular/popular.html">Популярные</a>
+            <a href="../selection/selectoin.html">Подбор</a>
+            <a href="../favorites/favorites.html">Избранное</a>
+            <a href="../FAQ/faq.html">FAQ</a>
+            <a href="../contacts/contacts.html">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="blok-katalog">
+        <div class="container">
+            <h1>Избранное</h1>
+            
+            <div class="panel-poisk">
+                <input type="text" class="poisk-katalog" placeholder="Поиск">
+            </div>
+
+            <div class="setka-kartochek" id="favorites-grid">
+                <!-- сюда вставляет карточки -->
+            </div>
+
+            <!-- пустое состояние -->
+            <div class="empty-state" id="empty-state">
+                <div class="empty-heart-icon">♡</div>
+                <p>Здесь появятся сохраненные ароматы.</p>
+            </div>
+            
+        </div>
+    </section>
+</main>
+
+<footer class="podval">
+    <p>КИПФИН Финансового университета при Правительстве РФ</p>
+    <p>Борисова Юлия 3ИСИП-724</p>
+    <p> &copy; 2026 Aroma Gallery</p>
+</footer>
+
+<script src="../db/db.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

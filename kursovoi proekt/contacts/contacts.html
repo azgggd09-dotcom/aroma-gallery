@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Aroma Gallery</title>
+    <meta name="description" content="Свяжитесь с парфюмером Aroma Gallery. Оставьте заявку на консультацию и получите помощь в выборе идеального аромата.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lora:wght@400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contacts.css">
+</head>
+<body>
+
+<header class="shapka">
+    <div class="container">
+         <a href="../home/index.html" class="logo">AROMA GALLERY</a>
+        
+        <input type="checkbox" id="burger-toggle" class="burger-toggle">
+        <label for="burger-toggle" class="burger">☰</label>
+
+        <nav class="menu">
+            <a href="../index.html">Главная</a>
+            <a href="../new/new.html">Новинки</a>
+            <a href="../popular/popular.html">Популярные</a>
+            <a href="../selection/selectoin.html">Подбор</a>
+            <a href="../favorites/favorites.html">Избранное</a>
+            <a href="../FAQ/faq.html">FAQ</a>
+            <a href="../contacts/contacts.html">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<main class="contacts-page">
+    <div class="bg-overlay"></div>
+
+    <div class="container contacts-container">
+        <h1 class="page-title">Контакты</h1>
+
+        <div class="contacts-content">
+            <!-- левая колонка -->
+            <div class="about-project">
+                <h2>О проекте</h2>
+                <p>Aroma Gallery — это камерное цифровое пространство, созданное для тех, кто ценит индивидуальность и хочет найти «свой» аромат без лишнего шума.</p>
+                <p>Мы не продаем парфюмерию и не транслируем рекламу.<br>Наша задача — стать вашим проводником в мир ольфакторных ощущений: мы структурировали информацию о лучших композициях, чтобы вы могли неспешно изучить пирамиду нот, понять характер бренда и довериться своему вкусу.</p>
+                <p>Добро пожаловать в атмосферу таинственности и роскоши.</p>
+            </div>
+
+            <!-- правая -->
+            <div class="contact-form-wrapper">
+                <h3>Задайте свой вопрос парфюмеру</h3>
+                <form action="#" class="contact-form">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="+7 999 ..." required>
+                    
+                    <div class="radio-group-title">Выберите способ связи</div>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="contact-method" value="call" checked>
+                            <span class="custom-radio"></span> Звонок
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="contact-method" value="whatsapp">
+                            <span class="custom-radio"></span> WhatsApp
+                        </label>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" required>
+                            <span class="custom-checkbox"></span> Я согласен(а) на обработку персональных данных
+                        </label>
+                    </div>
+
+                    <button type="submit" class="knopka-zolotaya">Оставить заявку</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="podval">
+    <p>КИПФИН Финансового университета при Правительстве РФ</p>
+    <p>Борисова Юлия 3ИСИП-724</p>
+    <p> &copy; 2026 Aroma Gallery</p>
+</footer>
+
+</body>
+</html>

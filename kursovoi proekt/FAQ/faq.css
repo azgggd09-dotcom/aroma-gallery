@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lora', serif;
+    background: #0D0A0B;
+    color: #E8DCCF;
+    font-size: 16px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* контейнер для шапки и подвала */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+/* шапка */
+.shapka {
+    background: #1A1114;
+    border-bottom: 1px solid #B08D57;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.shapka .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    gap: 20px;
+    flex-wrap: nowrap; 
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    color: #B08D57;
+    white-space: nowrap;
+    flex-shrink: 0; 
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #E8DCCF;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #B08D57;
+}
+
+.burger-toggle {
+    display: none;
+}
+
+.burger {
+    display: none;
+    background: none;
+    border: none;
+    color: #B08D57;
+    font-size: 28px;
+    cursor: pointer;
+    user-select: none;
+    flex-shrink: 0; 
+}
+
+
+main {
+    flex: 1; /*  main занимает всё свободное место прижимает футер вниз */
+}
+
+.faq-section-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - 140px); /* Экран минус шапка и футер */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+    background-color: #0D0A0B; 
+}
+
+/* Слой с фоном */
+.bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../FAQ/bg.webp');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.25; 
+    z-index: 1; 
+}
+
+/* Секция с контентом */
+.faq-section {
+    position: relative;
+    z-index: 2; 
+    color: #E8DCCF;
+    padding: 60px 20px;
+    display: flex;            
+    flex-direction: column;   
+    justify-content: center;
+    width: 100%;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.faq-title {
+    font-family: 'Lora', serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #B08D57;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.faq-item {
+    background-color: rgba(30, 15, 15, 0.7);
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    border: 1px solid #B08D57;
+}
+
+.faq-item:hover {
+    background-color: rgba(40, 20, 20, 0.9);
+}
+
+.faq-question {
+    padding: 20px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    position: relative;
+    color: #E8DCCF;
+}
+
+/* Скрываем ответ по умолчанию */
+.faq-answer {
+    max-height: 0;
+    padding: 0 25px;
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #E8DCCF;
+}
+
+/* Раскрытие при наведении для ПК */
+.faq-item:hover .faq-answer {
+    max-height: 300px;
+    padding: 0 25px 25px 25px;
+    opacity: 1;
+}
+
+/* Раскрытие при нажатии для телефонов */
+.faq-item:focus-within .faq-answer {
+    max-height: 300px;
+    padding: 0 25px 25px 25px;
+    opacity: 1;
+}
+
+/* Кнопка "Перейти к подбору" */
+.faq-button-wrapper {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn-gold {
+    display: inline-block;
+    background-color: #B08D57;
+    color: #0D0A0B;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.btn-gold:hover {
+    background-color: #8a6d3e;
+    color: #E8DCCF;
+    transform: translateY(-2px);
+}
+
+/* футер */
+.podval {
+    background: #1A1114;
+    padding: 30px 0;
+    text-align: center;
+    margin-top: 0;
+    position: relative;
+    z-index: 10; /* Гарантирует, что футер поверх фона */
+}
+
+.podval p {
+    color: #B08D57;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+@media (max-width: 1024px) {
+    .setka-kartochek {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .shapka .container {
+        position: relative;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 80px; 
+        left: 0;
+        width: 100%;
+        background-color: #0D0A0B;
+        border-bottom: 1px solid #B08D57;
+        padding: 20px 0;
+        gap: 0; 
+        transform: translateY(-150%);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        z-index: 99;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    }
+
+    .menu a {
+        font-size: 16px;
+        padding: 12px 20px;
+        text-align: left;
+        border-bottom: 1px solid rgba(176, 141, 87, 0.1);
+    }
+    
+    .menu a:last-child {
+        border-bottom: none;
+    }
+
+    .burger-toggle:checked ~ .menu {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+}

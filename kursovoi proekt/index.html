@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Gallery — Премиальная парфюмерия</title>
+    <meta name="description" content="Aroma Gallery — цифровая витрина премиальной парфюмерии. Каталог ароматов, подбор по нотам и консультация парфюмера.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lora:wght@400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home/main.css">
+</head>
+<body>
+<header class="shapka">
+    <div class="container">
+        <a href="home/index.html" class="logo">AROMA GALLERY</a>
+        
+        <input type="checkbox" id="burger-toggle" class="burger-toggle">
+        <label for="burger-toggle" class="burger">☰</label>
+
+        <nav class="menu">
+            <a href="index.html">Главная</a>
+            <a href="new/new.html">Новинки</a>
+            <a href="popular/popular.html">Популярные</a>
+            <a href="selection/selectoin.html">Подбор</a>
+            <a href="favorites/favorites.html">Избранное</a>
+            <a href="FAQ/faq.html">FAQ</a>
+            <a href="contacts/contacts.html">Контакты</a>
+        </nav>
+
+        <div class="poisk">
+            <input type="text" class="poisk-input" placeholder="Поиск">
+            <button class="poisk-btn">Найти</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Найди свой идеальный аромат</h1>
+        <p>Добро пожаловать в мир изысканной парфюмерии</p>
+        <a href="selection/selectoin.html" class="knopka-zolotaya">Подобрать аромат</a>
+    </section>
+
+    <!-- новинки -->
+    <section class="blok-karusel">
+        <div class="container">
+            <h2>Новинки</h2>
+        </div>
+        <div class="karusel">
+            <button class="strelka strelka-left">←</button>
+            <div class="lenta">
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/new/Myrrhe-Delire.webp" alt="Myrrhe &amp; Délire"></div>
+                    <h3>Myrrhe &amp; Délire</h3>
+                    <p class="brend">Chanel</p>
+                    <a href="product/product.html?name=Myrrhe%20%26%20D%C3%A9lire&amp;brand=Chanel&amp;img=../photo/new/Myrrhe-Delire.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/new/Aventus-Cologne.webp" alt="Aventus Cologne"></div>
+                    <h3>Aventus Cologne</h3>
+                    <p class="brend">Creed</p>
+                    <a href="product/product.html?name=Aventus%20Cologne&amp;brand=Creed&amp;img=../photo/new/Aventus-Cologne.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/new/Born-in-Roma-Yellow-Dream.webp" alt="Born in Roma Yellow Dream"></div>
+                    <h3>Born in Roma Yellow Dream</h3>
+                    <p class="brend">Valentino</p>
+                    <a href="product/product.html?name=Born%20in%20Roma%20Yellow%20Dream&amp;brand=Valentino&amp;img=../photo/new/Born-in-Roma-Yellow-Dream.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/new/Paradoxe-Intense.webp" alt="Paradoxe Intense"></div>
+                    <h3>Paradoxe Intense</h3>
+                    <p class="brend">Prada</p>
+                    <a href="product/product.html?name=Paradoxe%20Intense&amp;brand=Prada&amp;img=../photo/new/Paradoxe-Intense.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/new/Oud-Wood.webp" alt="Oud Wood"></div>
+                    <h3>Oud Wood</h3>
+                    <p class="brend">Tom Ford</p>
+                    <a href="product/product.html?name=Oud%20Wood&amp;brand=Tom%20Ford&amp;img=../photo/new/Oud-Wood.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/new/Cosmic-Kylie-Jenner.webp" alt="Cosmic Kylie Jenner"></div>
+                    <h3>Cosmic Kylie Jenner</h3>
+                    <p class="brend">Kylie Cosmetics</p>
+                    <a href="product/product.html?name=Cosmic%20Kylie%20Jenner&amp;brand=Kylie%20Cosmetics&amp;img=../photo/new/Cosmic-Kylie-Jenner.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+            </div>
+            <button class="strelka strelka-right">→</button>
+        </div>
+    </section>
+
+    <!-- популярное -->
+    <section class="blok-karusel">
+        <div class="container">
+            <h2>Популярное</h2>
+        </div>
+        <div class="karusel">
+            <button class="strelka strelka-left">←</button>
+            <div class="lenta">
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/popular/Sauvage-Elixir.webp" alt="Sauvage Elixir"></div>
+                    <h3>Sauvage Elixir</h3>
+                    <p class="brend">Dior</p>
+                    <a href="product/product.html?name=Sauvage%20Elixir&amp;brand=Dior&amp;img=../photo/popular/Sauvage-Elixir.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/popular/Bleu-de-Chanel.webp" alt="Bleu de Chanel"></div>
+                    <h3>Bleu de Chanel (EDT)</h3>
+                    <p class="brend">Chanel</p>
+                    <a href="product/product.html?name=Bleu%20de%20Chanel%20(EDT)&amp;brand=Chanel&amp;img=../photo/popular/Bleu-de-Chanel.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/popular/Coco-Mademoiselle.webp" alt="Coco Mademoiselle"></div>
+                    <h3>Coco Mademoiselle</h3>
+                    <p class="brend">Chanel</p>
+                    <a href="product/product.html?name=Coco%20Mademoiselle&amp;brand=Chanel&amp;img=../photo/popular/Coco-Mademoiselle.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/popular/Libre.webp" alt="Libre"></div>
+                    <h3>Libre</h3>
+                    <p class="brend">Yves Saint Laurent </p>
+                    <a href="product/product.html?name=Libre&amp;brand=Yves%20Saint%20Laurent&amp;img=../photo/popular/Libre.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/popular/J'adore.webp" alt="J'adore"></div>
+                    <h3>J'adore</h3>
+                    <p class="brend">Dior</p>
+                    <a href="product/product.html?name=J%27adore&amp;brand=Dior&amp;img=../photo/popular/J%27adore.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+                <div class="kartochka">
+                    <div class="kartinka"><img src="photo/popular/The-One.webp" alt="The One"></div>
+                    <h3>The One (Women)</h3>
+                    <p class="brend">Dolce &amp; Gabbana</p>
+                    <a href="product/product.html?name=The%20One%20(Women)&amp;brand=Dolce%20%26%20Gabbana&amp;img=../photo/popular/The-One.webp" class="knopka-prozrachnaya">Подробнее</a>
+                </div>
+            </div>
+            <button class="strelka strelka-right">→</button>
+        </div>
+    </section>
+
+    <!-- банк ароматов для поиска -->
+    <div id="hidden-cards" style="display: none;">
+
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Myrrhe-Delire.webp" alt="Myrrhe &amp; Délire"></div>
+            <h3>MYRRHE &amp; DÉLIRE</h3>
+            <p class="brend">Chanel</p>
+            <a href="product/product.html?name=Myrrhe%20%26%20D%C3%A9lire&amp;brand=Chanel&amp;img=../photo/new/Myrrhe-Delire.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Aventus-Cologne.webp" alt="Aventus Cologne"></div>
+            <h3>AVENTUS COLOGNE</h3>
+            <p class="brend">Creed</p>
+            <a href="product/product.html?name=Aventus%20Cologne&amp;brand=Creed&amp;img=../photo/new/Aventus-Cologne.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Born-in-Roma-Yellow-Dream.webp" alt="Born in Roma Yellow Dream"></div>
+            <h3>BORN IN ROMA YELLOW DREAM</h3>
+            <p class="brend">Valentino</p>
+            <a href="product/product.html?name=Born%20in%20Roma%20Yellow%20Dream&amp;brand=Valentino&amp;img=../photo/new/Born-in-Roma-Yellow-Dream.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Oud-Wood.webp" alt="Oud Wood"></div>
+            <h3>OUD WOOD</h3>
+            <p class="brend">Tom Ford</p>
+            <a href="product/product.html?name=Oud%20Wood&amp;brand=Tom%20Ford&amp;img=../photo/new/Oud-Wood.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Paradoxe-Intense.webp" alt="Paradoxe Intense"></div>
+            <h3>PARADOXE INTENSE</h3>
+            <p class="brend">Prada</p>
+            <a href="product/product.html?name=Paradoxe%20Intense&amp;brand=Prada&amp;img=../photo/new/Paradoxe-Intense.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Goddess-Intense.webp" alt="Goddess Intense"></div>
+            <h3>GODDESS INTENSE</h3>
+            <p class="brend">Burberry</p>
+            <a href="product/product.html?name=Goddess%20Intense&amp;brand=Burberry&amp;img=../photo/new/Goddess-Intense.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Le-Male-Elixir.webp" alt="Le Male Elixir"></div>
+            <h3>LE MALE ELIXIR</h3>
+            <p class="brend">Jean Paul Gaultier</p>
+            <a href="product/product.html?name=Le%20Male%20Elixir&amp;brand=Jean%20Paul%20Gaultier&amp;img=../photo/new/Le-Male-Elixir.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/1-Million-Royal.webp" alt="1 Million Royal"></div>
+            <h3>1 MILLION ROYAL</h3>
+            <p class="brend">Paco Rabanne</p>
+            <a href="product/product.html?name=1%20Million%20Royal&amp;brand=Paco%20Rabanne&amp;img=../photo/new/1-Million-Royal.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/N°5-L'Eau-Allure.webp" alt="N5 L'Eau Allure"></div>
+            <h3>N°5 L'EAU ALLURE</h3>
+            <p class="brend">Chanel</p>
+            <a href="product/product.html?name=N%C2%B05%20L%27Eau%20Allure&amp;brand=Chanel&amp;img=../photo/new/N%C2%B05-L%27Eau-Allure.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Scandal-Absolu.webp" alt="Scandal Absolu"></div>
+            <h3>SCANDAL ABSOLU</h3>
+            <p class="brend">Jean Paul Gaultier</p>
+            <a href="product/product.html?name=Scandal%20Absolu&amp;brand=Jean%20Paul%20Gaultier&amp;img=../photo/new/Scandal-Absolu.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/guidance.webp" alt="Guidance"></div>
+            <h3>GUIDANCE</h3>
+            <p class="brend">Amouage</p>
+            <a href="product/product.html?name=Guidance&amp;brand=Amouage&amp;img=../photo/new/Guidance.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Oud-Maracuja.webp" alt="Oud Maracuja"></div>
+            <h3>OUD MARACUJÁ</h3>
+            <p class="brend">Maison Crivelli</p>
+            <a href="product/product.html?name=Oud%20Maracuja&amp;brand=Maison%20Crivelli&amp;img=../photo/new/Oud-Maracuja.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/MYSLF.webp" alt="MYSLF"></div>
+            <h3>MYSLF</h3>
+            <p class="brend">Yves Saint Laurent</p>
+            <a href="product/product.html?name=MYSLF&amp;brand=Yves%20Saint%20Laurent&amp;img=../photo/new/MYSLF.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Barenia.webp" alt="Barénia"></div>
+            <h3>BARÉNIA</h3>
+            <p class="brend">Hermès</p>
+            <a href="product/product.html?name=Bar%C3%A9nia&amp;brand=Herm%C3%A8s&amp;img=../photo/new/Barenia.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/H24-Herbes-Vives.webp" alt="H24 Herbes Vives"></div>
+            <h3>H24 HERBES VIVES</h3>
+            <p class="brend">Hermès</p>
+            <a href="product/product.html?name=H24%20Herbes%20Vives&amp;brand=Herm%C3%A8s&amp;img=../photo/new/H24-Herbes-Vives.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Terre-d'Hermes-Eau-Givree.webp" alt="Terre d'Hermès Eau Givrée"></div>
+            <h3>TERRE D'HERMÈS EAU GIVRÉE</h3>
+            <p class="brend">Hermès</p>
+            <a href="product/product.html?name=Terre%20d%27Hermes%20Eau%20Givree&amp;brand=Herm%C3%A8s&amp;img=../photo/new/Terre-d-Hermes-Eau-Givree.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/L'Homme-Ideal-Sport.webp" alt="L'Homme Idéal Sport"></div>
+            <h3>L'HOMME IDÉAL SPORT</h3>
+            <p class="brend">Guerlain</p>
+            <a href="product/product.html?name=L%27Homme%20Ideal%20Sport&amp;brand=Guerlain&amp;img=../photo/new/L%27Homme-Ideal-Sport.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Aqua-Allegoria-Florabloom.webp" alt="Aqua Allegoria Florabloom"></div>
+            <h3>AQUA ALLEGORIA FLORABLOOM</h3>
+            <p class="brend">Guerlain</p>
+            <a href="product/product.html?name=Aqua%20Allegoria%20Florabloom&amp;brand=Guerlain&amp;img=../photo/new/Aqua-Allegoria-Florabloom.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Shalimar-L'Essence.webp" alt="Shalimar L'Essence"></div>
+            <h3>SHALIMAR L'ESSENCE</h3>
+            <p class="brend">Guerlain</p>
+            <a href="product/product.html?name=Shalimar%20L%27Essence&amp;brand=Guerlain&amp;img=../photo/new/Shalimar-L-Essence.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Idole-Aura.webp" alt="Idôle Aura"></div>
+            <h3>IDÔLE AURA</h3>
+            <p class="brend">Lancôme</p>
+            <a href="product/product.html?name=Idole%20Aura&amp;brand=Lanc%C3%B4me&amp;img=../photo/new/Idole-Aura.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/La-Nuit-Tresor-Le-Parfum.webp" alt="La Nuit Trésor Le Parfum"></div>
+            <h3>LA NUIT TRÉSOR LE PARFUM</h3>
+            <p class="brend">Lancôme</p>
+            <a href="product/product.html?name=La%20Nuit%20Tresor%20Le%20Parfum&amp;brand=Lanc%C3%B4me&amp;img=../photo/new/La-Nuit-Tresor-Le-Parfum.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Born-in-Roma-The-Gold.webp" alt="Born in Roma The Gold"></div>
+            <h3>BORN IN ROMA THE GOLD</h3>
+            <p class="brend">Valentino</p>
+            <a href="product/product.html?name=Born%20in%20Roma%20The%20Gold&amp;brand=Valentino&amp;img=../photo/new/Born-in-Roma-The-Gold.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Paradoxe-Virtual-Flower.webp" alt="Paradoxe Virtual Flower"></div>
+            <h3>PARADOXE VIRTUAL FLOWER</h3>
+            <p class="brend">Prada</p>
+            <a href="product/product.html?name=Anatomy%20of%20Dreams&amp;brand=Prada&amp;img=../photo/new/Paradoxe-Virtual-Flower.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Ocean-di-Gioia.webp" alt="Ocean di Gioia"></div>
+            <h3>OCEAN DI GIOIA</h3>
+            <p class="brend">Giorgio Armani</p>
+            <a href="product/product.html?name=Ocean%20di%20Gioia&amp;brand=Giorgio%20Armani&amp;img=../photo/new/Ocean-di-Gioia.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Si-Passione-Intense.webp" alt="Sì Passione Intense"></div>
+            <h3>SÌ PASSIONE INTENSE</h3>
+            <p class="brend">Giorgio Armani</p>
+            <a href="product/product.html?name=Si%20Passione%20Intense&amp;brand=Giorgio%20Armani&amp;img=../photo/new/Si-Passione-Intense.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/The-Only-One-Intense.webp" alt="The Only One Intense"></div>
+            <h3>THE ONLY ONE INTENSE</h3>
+            <p class="brend">Dolce &amp; Gabbana</p>
+            <a href="product/product.html?name=The%20Only%20One%20Intense&amp;brand=Dolce%20%26%20Gabbana&amp;img=../photo/new/The-Only-One-Intense.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Devotion-Pour-Homme.webp" alt="Devotion Pour Homme"></div>
+            <h3>DEVOTION POUR HOMME</h3>
+            <p class="brend">Dolce &amp; Gabbana</p>
+            <a href="product/product.html?name=Devotion%20Pour%20Homme&amp;brand=Dolce%20%26%20Gabbana&amp;img=../photo/new/Devotion-Pour-Homme.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Fame-Le-Parfum.webp" alt="Fame Le Parfum"></div>
+            <h3>FAME LE PARFUM</h3>
+            <p class="brend">Paco Rabanne</p>
+            <a href="product/product.html?name=Fame%20Le%20Parfum&amp;brand=Paco%20Rabanne&amp;img=../photo/new/Fame-Le-Parfum.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Fame-Blooming-Pink.webp" alt="Fame Blooming Pink"></div>
+            <h3>FAME BLOOMING PINK</h3>
+            <p class="brend">Paco Rabanne</p>
+            <a href="product/product.html?name=Fame%20Blooming%20Pink&amp;brand=Paco%20Rabanne&amp;img=../photo/new/Fame-Blooming-Pink.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Boss-Alive-Intense.webp" alt="Boss Alive Intense"></div>
+            <h3>BOSS ALIVE INTENSE</h3>
+            <p class="brend">Hugo Boss</p>
+            <a href="product/product.html?name=Boss%20Alive%20Intense&amp;brand=Hugo%20Boss&amp;img=../photo/new/Boss-Alive-Intense.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Guilty-Pour-Femme-Elixir.webp" alt="Guilty Pour Femme Elixir"></div>
+            <h3>GUILTY POUR FEMME ELIXIR</h3>
+            <p class="brend">Gucci</p>
+            <a href="product/product.html?name=Guilty%20Pour%20Femme%20Elixir&amp;brand=Gucci&amp;img=../photo/new/Guilty-Pour-Femme-Elixir.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/new/Flora-Gorgeous-Orchid.webp" alt="Flora Gorgeous Orchid"></div>
+            <h3>FLORA GORGEOUS ORCHID</h3>
+            <p class="brend">Gucci</p>
+            <a href="product/product.html?name=Flora%20Gorgeous%20Orchid&amp;brand=Gucci&amp;img=../photo/new/Flora-Gorgeous-Orchid.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Sauvage-Elixir.webp" alt="Sauvage Elixir"></div>
+            <h3>SAUVAGE ELIXIR</h3>
+            <p class="brend">Dior</p>
+            <a href="product/product.html?name=Sauvage%20Elixir&amp;brand=Dior&amp;img=../photo/popular/Sauvage%20Elixir.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Bleu-de-Chanel.webp" alt="Bleu de Chanel EDT"></div>
+            <h3>BLEU DE CHANEL (EDT)</h3>
+            <p class="brend">Chanel</p>
+            <a href="product/product.html?name=Bleu%20de%20Chanel%20(EDT)&amp;brand=Chanel&amp;img=../photo/popular/Bleu-de-Chanel.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Bleu-de-Chanel.webp" alt="Bleu de Chanel EDP"></div>
+            <h3>BLEU DE CHANEL (EDP)</h3>
+            <p class="brend">Chanel</p>
+            <a href="product/product.html?name=Bleu%20de%20Chanel%20(EDP)&amp;brand=Chanel&amp;img=../photo/popular/Bleu-de-Chanel.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Bleu-de-Chanel.webp" alt="Bleu de Chanel Parfum"></div>
+            <h3>BLEU DE CHANEL (PARFUM)</h3>
+            <p class="brend">Chanel</p>
+            <a href="product/product.html?name=Bleu%20de%20Chanel%20(Parfum)&amp;brand=Chanel&amp;img=../photo/popular/Bleu-de-Chanel.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Coco-Mademoiselle.webp" alt="Coco Mademoiselle"></div>
+            <h3>COCO MADEMOISELLE</h3>
+            <p class="brend">Chanel</p>
+            <a href="product/product.html?name=Coco%20Mademoiselle&amp;brand=Chanel&amp;img=../photo/popular/Coco-Mademoiselle.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Libre.webp" alt="Libre"></div>
+            <h3>LIBRE</h3>
+            <p class="brend">Yves Saint Laurent</p>
+            <a href="product/product.html?name=Libre&amp;brand=Yves%20Saint%20Laurent&amp;img=../photo/popular/Libre.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/J'adore.webp" alt="J'adore"></div>
+            <h3>J'ADORE</h3>
+            <p class="brend">Dior</p>
+            <a href="product/product.html?name=J%27adore&amp;brand=Dior&amp;img=../photo/popular/J%27adore.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/The-One.webp" alt="The One Women"></div>
+            <h3>THE ONE (WOMEN)</h3>
+            <p class="brend">Dolce &amp; Gabbana</p>
+            <a href="product/product.html?name=The%20One%20(Women)&amp;brand=Dolce%20%26%20Gabbana&amp;img=../photo/popular/The-One.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/The-One.webp" alt="The One Men"></div>
+            <h3>THE ONE (MEN)</h3>
+            <p class="brend">Dolce &amp; Gabbana</p>
+            <a href="product/product.html?name=The%20One%20(Men)&amp;brand=Dolce%20%26%20Gabbana&amp;img=../photo/popular/The-One.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Acqua-di-Gio.webp" alt="Acqua di Giò"></div>
+            <h3>ACQUA DI GIÒ</h3>
+            <p class="brend">Giorgio Armani</p>
+            <a href="product/product.html?name=Acqua%20di%20Gio&amp;brand=Giorgio%20Armani&amp;img=../photo/popular/Acqua-di-Gio.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Invictus.webp" alt="Invictus"></div>
+            <h3>INVICTUS</h3>
+            <p class="brend">Paco Rabanne</p>
+            <a href="product/product.html?name=Invictus&amp;brand=Paco%20Rabanne&amp;img=../photo/popular/Invictus.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Good-Girl.webp" alt="Good Girl"></div>
+            <h3>GOOD GIRL</h3>
+            <p class="brend">Carolina Herrera</p>
+            <a href="product/product.html?name=Good%20Girl&amp;brand=Carolina%20Herrera&amp;img=../photo/popular/Good-Girl.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Erba-Pura.webp" alt="Erba Pura"></div>
+            <h3>ERBA PURA</h3>
+            <p class="brend">Xerjoff</p>
+            <a href="product/product.html?name=Erba%20Pura&amp;brand=Xerjoff&amp;img=../photo/popular/Erba-Pura.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Terre-d'Hermes.webp" alt="Terre d'Hermès"></div>
+            <h3>TERRE D'HERMÈS</h3>
+            <p class="brend">Hermès</p>
+            <a href="product/product.html?name=Terre%20d%27Hermes&amp;brand=Herm%C3%A8s&amp;img=../photo/popular/Terre-d%27Hermes.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/spicebomb.webp" alt="Spicebomb"></div>
+            <h3>SPICEBOMB</h3>
+            <p class="brend">Viktor &amp; Rolf</p>
+            <a href="product/product.html?name=Spicebomb&amp;brand=Viktor%20%26%20Rolf&amp;img=../photo/popular/spicebomb.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Aventus-for-Her.webp" alt="Aventus for Her"></div>
+            <h3>AVENTUS FOR HER</h3>
+            <p class="brend">Creed</p>
+            <a href="product/product.html?name=Aventus%20for%20Her&amp;brand=Creed&amp;img=../photo/popular/Aventus-for-Her.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Silver-Mountain-Water.webp" alt="Silver Mountain Water"></div>
+            <h3>SILVER MOUNTAIN WATER</h3>
+            <p class="brend">Creed</p>
+            <a href="product/product.html?name=Silver%20Mountain%20Water&amp;brand=Creed&amp;img=../photo/popular/Silver-Mountain-Water.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Green-Irish-Tweed.webp" alt="Green Irish Tweed"></div>
+            <h3>GREEN IRISH TWEED</h3>
+            <p class="brend">Creed</p>
+            <a href="product/product.html?name=Green%20Irish%20Tweed&amp;brand=Creed&amp;img=../photo/popular/Green-Irish-Tweed.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Reflection-Man.webp" alt="Reflection Man"></div>
+            <h3>REFLECTION MAN</h3>
+            <p class="brend">Amouage</p>
+            <a href="product/product.html?name=Reflection%20Man&amp;brand=Amouage&amp;img=../photo/popular/Reflection-Man.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Jubilation-25.webp" alt="Jubilation 25"></div>
+            <h3>JUBILATION 25</h3>
+            <p class="brend">Amouage</p>
+            <a href="product/product.html?name=Jubilation%2025&amp;brand=Amouage&amp;img=../photo/popular/Jubilation-25.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Beach-Hut-Man.webp" alt="Beach Hut Man"></div>
+            <h3>BEACH HUT MAN</h3>
+            <p class="brend">Amouage</p>
+            <a href="product/product.html?name=Beach%20Hut%20Man&amp;brand=Amouage&amp;img=../photo/popular/Beach-Hut-Man.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Naxos.webp" alt="Naxos"></div>
+            <h3>NAXOS</h3>
+            <p class="brend">Xerjoff</p>
+            <a href="product/product.html?name=Naxos&amp;brand=Xerjoff&amp;img=../photo/popular/Naxos.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Alexandria-II.webp" alt="Alexandria II"></div>
+            <h3>ALEXANDRIA II</h3>
+            <p class="brend">Xerjoff</p>
+            <a href="product/product.html?name=Alexandria%20II&amp;brand=Xerjoff&amp;img=../photo/popular/Alexandria-II.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Torino22.webp" alt="Torino22"></div>
+            <h3>TORINO22</h3>
+            <p class="brend">Xerjoff</p>
+            <a href="product/product.html?name=Torino22&amp;brand=Xerjoff&amp;img=../photo/popular/Torino22.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Herod.webp" alt="Herod"></div>
+            <h3>HEROD</h3>
+            <p class="brend">Parfums de Marly</p>
+            <a href="product/product.html?name=Herod&amp;brand=Parfums%20de%20Marly&amp;img=../photo/popular/Herod.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Pegasus.webp" alt="Pegasus"></div>
+            <h3>PEGASUS</h3>
+            <p class="brend">Parfums de Marly</p>
+            <a href="product/product.html?name=Pegasus&amp;brand=Parfums%20de%20Marly&amp;img=../photo/popular/Pegasus.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Carlisle.webp" alt="Carlisle"></div>
+            <h3>CARLISLE</h3>
+            <p class="brend">Parfums de Marly</p>
+            <a href="product/product.html?name=Carlisle&amp;brand=Parfums%20de%20Marly&amp;img=../photo/popular/Carlisle.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Delina.webp" alt="Delina"></div>
+            <h3>DELINA</h3>
+            <p class="brend">Parfums de Marly</p>
+            <a href="product/product.html?name=Delina&amp;brand=Parfums%20de%20Marly&amp;img=../photo/popular/Delina.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Oud-Wood.webp" alt="Oud Wood"></div>
+            <h3>OUD WOOD</h3>
+            <p class="brend">Tom Ford</p>
+            <a href="product/product.html?name=Oud%20Wood&amp;brand=Tom%20Ford&amp;img=../photo/popular/Oud-Wood.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Tobacco-Vanille.webp" alt="Tobacco Vanille"></div>
+            <h3>TOBACCO VANILLE</h3>
+            <p class="brend">Tom Ford</p>
+            <a href="product/product.html?name=Tobacco%20Vanille&amp;brand=Tom%20Ford&amp;img=../photo/popular/Tobacco-Vanille.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Lost-Cherry.webp" alt="Lost Cherry"></div>
+            <h3>LOST CHERRY</h3>
+            <p class="brend">Tom Ford</p>
+            <a href="product/product.html?name=Lost%20Cherry&amp;brand=Tom%20Ford&amp;img=../photo/popular/Lost-Cherry.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Rose-Prick.webp" alt="Rose Prick"></div>
+            <h3>ROSE PRICK</h3>
+            <p class="brend">Tom Ford</p>
+            <a href="product/product.html?name=Rose%20Prick&amp;brand=Tom%20Ford&amp;img=../photo/popular/Rose-Prick.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Grand-Soir.webp" alt="Grand Soir"></div>
+            <h3>GRAND SOIR</h3>
+            <p class="brend">Maison Francis Kurkdjian</p>
+            <a href="product/product.html?name=Grand%20Soir&amp;brand=Maison%20Francis%20Kurkdjian&amp;img=../photo/popular/Grand-Soir.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Oud-Satin-Mood.webp" alt="Oud Satin Mood"></div>
+            <h3>OUD SATIN MOOD</h3>
+            <p class="brend">Maison Francis Kurkdjian</p>
+            <a href="product/product.html?name=Oud%20Satin%20Mood&amp;brand=Maison%20Francis%20Kurkdjian&amp;img=../photo/popular/Oud-Satin-Mood.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+        <div class="kartochka">
+            <div class="kartinka"><img src="photo/popular/Gentle-Fluidity-Gold.webp" alt="Gentle Fluidity Gold"></div>
+            <h3>GENTLE FLUIDITY GOLD</h3>
+            <p class="brend">Maison Francis Kurkdjian</p>
+            <a href="product/product.html?name=Gentle%20Fluidity%20Gold&amp;brand=Maison%20Francis%20Kurkdjian&amp;img=../photo/popular/Gentle-Fluidity-Gold.webp" class="knopka-prozrachnaya">Подробнее</a>
+        </div>
+
+    </div>
+<div id="search-results" class="container"><div class="search-grid"></div></div></main>
+
+<footer class="podval">
+    <p>КИПФИН Финансового университета при Правительстве РФ</p>
+    <p>Борисова Юлия 3ИСИП-724</p>
+    <p> © 2026 Aroma Gallery</p>
+</footer>
+<script src="db/db.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подбор аромата — Aroma Gallery</title>
+    <meta name="description" content="Интерактивный подбор парфюма по нотам в Aroma Gallery. Выберите любимые ингредиенты и найдите свой идеальный аромат.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lora:wght@400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="selection.css">
+</head>
+<body>
+
+<header class="shapka">
+    <div class="container">
+         <a href="../home/index.html" class="logo">AROMA GALLERY</a>
+        
+        
+        <input type="checkbox" id="burger-toggle" class="burger-toggle"><!-- чекбокс управляет бургером -->
+        <label for="burger-toggle" class="burger">☰</label><!-- связан с чекбоксом по ID -->
+
+        <nav class="menu">
+            <a href="../index.html">Главная</a>
+            <a href="../new/new.html">Новинки</a>
+            <a href="../popular/popular.html">Популярные</a>
+            <a href="../selection/selectoin.html">Подбор</a>
+            <a href="../favorites/favorites.html">Избранное</a>
+            <a href="../FAQ/faq.html">FAQ</a>
+            <a href="../contacts/contacts.html">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<main class="selection-page">
+    <div class="bg-overlay"></div>
+
+    <div class="container selection-container">
+        <div class="selection-header">
+            <h1>Подбор аромата</h1>
+            <p>Выберите ноты, пол и семейство аромата, чтобы найти идеальное звучание.</p>
+        </div>
+
+        <div class="selection-content">
+            <div class="filters-panel">
+                <div class="filter-group">
+                    <h2>Ноты</h2>
+                    <div class="notes-list">
+                        <label class="checkbox-label"><input type="checkbox" value="бергамот"> Бергамот <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="лимон"> Лимон <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="лаванда"> Лаванда <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="роза"> Роза <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="жасмин"> Жасмин <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="ваниль"> Ваниль <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="сандал"> Сандал <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="кедр"> Кедр <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="корица"> Корица <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="мускус"> Мускус <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="амбра"> Амбра <span class="custom-checkbox"></span></label>
+                        <label class="checkbox-label"><input type="checkbox" value="пачули"> Пачули <span class="custom-checkbox"></span></label>
+                    </div>
+                </div>
+                <button id="reset-filters" class="knopka-prozrachnaya">Сбросить</button>
+            </div>
+
+            <div class="results-panel">
+                <h2>Найденные ароматы</h2>
+                
+                <div class="results-wrapper">
+                    <button class="strelka strelka-left" id="slide-left">‹</button>
+                    
+                    <div class="results-track" id="results-track">
+                        <!-- сюда вставляет карточки -->
+                        <p class="empty-message">Выберите ноты слева, чтобы увидеть результаты.</p>
+                    </div>
+                    
+                    <button class="strelka strelka-right" id="slide-right">›</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="podval">
+    <p>КИПФИН Финансового университета при Правительстве РФ</p>
+    <p>Борисова Юлия 3ИСИП-724</p>
+    <p> &copy; 2026 Aroma Gallery</p>
+</footer>
+<script src="../db/db.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
