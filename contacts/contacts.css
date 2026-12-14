@@ -318,6 +318,16 @@ ul {
     margin: 0;
 }
 
+.form-message {
+  margin-top: 16px;
+  font-size: 15px;
+  text-align: center;
+  min-height: 22px;
+}
+
+.form-message.success { color: #76B86D; }
+.form-message.error   { color: #B86F6D; }
+
 @media (max-width: 1024px) {
     .contacts-content {
         flex-direction: column;
